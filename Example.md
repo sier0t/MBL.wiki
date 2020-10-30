@@ -90,3 +90,16 @@ int main() {
   }
 ]
 ```
+
+### CMake
+CMakeLists.txt used to build above example:
+
+```cmake
+cmake_minimum_required(VERSION 3.5)
+project(MBL_example)
+
+find_package(MBL REQUIRED)
+
+add_executable(example example.cxx)
+target_link_libraries(example MBL::MBL_Static)
+```
